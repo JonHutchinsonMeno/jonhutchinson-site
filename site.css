@@ -80,7 +80,7 @@ h3{font-size:clamp(23px,2.2vw,28px);letter-spacing:-.02em;line-height:1.15}
 .art{width:150%;max-width:none;margin:-16% -26% -20% -24%;justify-self:end}
 @media (max-width:860px){
   .hero-grid{grid-template-columns:1fr}
-  .art{width:112%;max-width:460px;margin:-10% 0 -14% -12%;justify-self:start}
+  .art{width:112%;max-width:460px;margin:-10% auto -14%;justify-self:center}
 }
 
 /* two-column split */
